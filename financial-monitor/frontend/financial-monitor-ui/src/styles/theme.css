@@ -1,0 +1,50 @@
+@import url("https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
+
+:root {
+  /* Surfaces */
+  --bg-void: #0b0f14;
+  --bg-panel: #131a22;
+  --bg-panel-2: #171f28;
+
+  /* Lines */
+  --line: rgba(232, 226, 223, 0.08);
+  --line-strong: rgba(232, 226, 223, 0.16);
+
+  /* Text */
+  --text-main: #ede8dd;
+  --text-muted: #a8a296;
+
+  /* Accents */
+  --accent-color: #c9a227; /* signature gold */
+  --accent-dim: rgba(201, 162, 39, 0.35);
+  --mint: #3ecf8e; /* completed */
+  --coral: #ff6b5b; /* failed */
+  --amber: #f0a93a; /* pending */
+
+  /* Fonts */
+  --font-display: "Frank Ruhl Libre", serif;
+  --font-body: "Heebo", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  /* Legacy aliases used by earlier component CSS */
+  --glass-border: var(--line-strong);
+  --bg-dark: var(--bg-void);
+}
+
+body {
+  background: var(--bg-void);
+  background-image: radial-gradient(
+      ellipse 900px 500px at 15% -10%,
+      rgba(201, 162, 39, 0.06),
+      transparent
+    ),
+    radial-gradient(ellipse 700px 500px at 100% 10%, rgba(62, 207, 142, 0.04), transparent);
+  color: var(--text-main);
+  font-family: var(--font-body);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  direction: ltr;
+  unicode-bidi: isolate;
+}

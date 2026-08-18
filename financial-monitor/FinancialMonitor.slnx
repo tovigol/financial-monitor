@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/FinancialMonitor.Api/FinancialMonitor.Api.csproj" />
+    <Project Path="backend/FinancialMonitor.Tests/FinancialMonitor.Tests.csproj" />
+  </Folder>
+</Solution>

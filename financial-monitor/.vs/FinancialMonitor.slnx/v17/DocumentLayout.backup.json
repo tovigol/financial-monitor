@@ -1,0 +1,166 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Work\\monitor\\financial-monitor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1B40E3DF-E97B-33DE-736B-575225F1CC2F}|backend\\FinancialMonitor.Api\\FinancialMonitor.Api.csproj|c:\\work\\monitor\\financial-monitor\\backend\\financialmonitor.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B40E3DF-E97B-33DE-736B-575225F1CC2F}|backend\\FinancialMonitor.Api\\FinancialMonitor.Api.csproj|solutionrelative:backend\\financialmonitor.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B40E3DF-E97B-33DE-736B-575225F1CC2F}|backend\\FinancialMonitor.Api\\FinancialMonitor.Api.csproj|c:\\work\\monitor\\financial-monitor\\backend\\financialmonitor.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1B40E3DF-E97B-33DE-736B-575225F1CC2F}|backend\\FinancialMonitor.Api\\FinancialMonitor.Api.csproj|solutionrelative:backend\\financialmonitor.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B40E3DF-E97B-33DE-736B-575225F1CC2F}|backend\\FinancialMonitor.Api\\FinancialMonitor.Api.csproj|c:\\work\\monitor\\financial-monitor\\backend\\financialmonitor.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1B40E3DF-E97B-33DE-736B-575225F1CC2F}|backend\\FinancialMonitor.Api\\FinancialMonitor.Api.csproj|solutionrelative:backend\\financialmonitor.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67101EAE-FC74-E02F-AB4C-2ABC7911B7D1}|backend\\FinancialMonitor.Tests\\FinancialMonitor.Tests.csproj|c:\\work\\monitor\\financial-monitor\\backend\\financialmonitor.tests\\transactionstoretests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67101EAE-FC74-E02F-AB4C-2ABC7911B7D1}|backend\\FinancialMonitor.Tests\\FinancialMonitor.Tests.csproj|solutionrelative:backend\\financialmonitor.tests\\transactionstoretests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67101EAE-FC74-E02F-AB4C-2ABC7911B7D1}|backend\\FinancialMonitor.Tests\\FinancialMonitor.Tests.csproj|c:\\work\\monitor\\financial-monitor\\backend\\financialmonitor.tests\\service\\transactionservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67101EAE-FC74-E02F-AB4C-2ABC7911B7D1}|backend\\FinancialMonitor.Tests\\FinancialMonitor.Tests.csproj|solutionrelative:backend\\financialmonitor.tests\\service\\transactionservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67101EAE-FC74-E02F-AB4C-2ABC7911B7D1}|backend\\FinancialMonitor.Tests\\FinancialMonitor.Tests.csproj|c:\\work\\monitor\\financial-monitor\\backend\\financialmonitor.tests\\transactionservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67101EAE-FC74-E02F-AB4C-2ABC7911B7D1}|backend\\FinancialMonitor.Tests\\FinancialMonitor.Tests.csproj|solutionrelative:backend\\financialmonitor.tests\\transactionservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B40E3DF-E97B-33DE-736B-575225F1CC2F}|backend\\FinancialMonitor.Api\\FinancialMonitor.Api.csproj|c:\\work\\monitor\\financial-monitor\\backend\\financialmonitor.api\\storag\\itransactionstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B40E3DF-E97B-33DE-736B-575225F1CC2F}|backend\\FinancialMonitor.Api\\FinancialMonitor.Api.csproj|solutionrelative:backend\\financialmonitor.api\\storag\\itransactionstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Work\\monitor\\financial-monitor\\backend\\FinancialMonitor.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "backend\\FinancialMonitor.Api\\appsettings.json",
+              "ToolTip": "C:\\Work\\monitor\\financial-monitor\\backend\\FinancialMonitor.Api\\appsettings.json",
+              "RelativeToolTip": "backend\\FinancialMonitor.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-18T01:53:47.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Work\\monitor\\financial-monitor\\backend\\FinancialMonitor.Api\\Program.cs",
+              "RelativeDocumentMoniker": "backend\\FinancialMonitor.Api\\Program.cs",
+              "ToolTip": "C:\\Work\\monitor\\financial-monitor\\backend\\FinancialMonitor.Api\\Program.cs",
+              "RelativeToolTip": "backend\\FinancialMonitor.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T01:52:04.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Work\\monitor\\financial-monitor\\backend\\FinancialMonitor.Api\\Dockerfile",
+              "RelativeDocumentMoniker": "backend\\FinancialMonitor.Api\\Dockerfile",
+              "ToolTip": "C:\\Work\\monitor\\financial-monitor\\backend\\FinancialMonitor.Api\\Dockerfile",
+              "RelativeToolTip": "backend\\FinancialMonitor.Api\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-08-18T01:42:22.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{08a1bf1d-7967-4afc-8253-1790862ab8c9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TransactionServiceTests.cs",
+              "DocumentMoniker": "C:\\Work\\monitor\\financial-monitor\\backend\\FinancialMonitor.Tests\\Service\\TransactionServiceTests.cs",
+              "RelativeDocumentMoniker": "backend\\FinancialMonitor.Tests\\Service\\TransactionServiceTests.cs",
+              "ToolTip": "C:\\Work\\monitor\\financial-monitor\\backend\\FinancialMonitor.Tests\\Service\\TransactionServiceTests.cs",
+              "RelativeToolTip": "backend\\FinancialMonitor.Tests\\Service\\TransactionServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T01:24:38.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TransactionStoreTests.cs",
+              "DocumentMoniker": "C:\\Work\\monitor\\financial-monitor\\backend\\FinancialMonitor.Tests\\TransactionStoreTests.cs",
+              "RelativeDocumentMoniker": "backend\\FinancialMonitor.Tests\\TransactionStoreTests.cs",
+              "ToolTip": "C:\\Work\\monitor\\financial-monitor\\backend\\FinancialMonitor.Tests\\TransactionStoreTests.cs",
+              "RelativeToolTip": "backend\\FinancialMonitor.Tests\\TransactionStoreTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T01:16:01.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:10:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TransactionServiceTests.cs",
+              "DocumentMoniker": "C:\\Work\\monitor\\financial-monitor\\backend\\FinancialMonitor.Tests\\TransactionServiceTests.cs",
+              "RelativeDocumentMoniker": "backend\\FinancialMonitor.Tests\\TransactionServiceTests.cs",
+              "ToolTip": "C:\\Work\\monitor\\financial-monitor\\backend\\FinancialMonitor.Tests\\TransactionServiceTests.cs",
+              "RelativeToolTip": "backend\\FinancialMonitor.Tests\\TransactionServiceTests.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAmwFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T01:16:41.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ITransactionStore.cs",
+              "DocumentMoniker": "C:\\Work\\monitor\\financial-monitor\\backend\\FinancialMonitor.Api\\Storag\\ITransactionStore.cs",
+              "RelativeDocumentMoniker": "backend\\FinancialMonitor.Api\\Storag\\ITransactionStore.cs",
+              "ToolTip": "C:\\Work\\monitor\\financial-monitor\\backend\\FinancialMonitor.Api\\Storag\\ITransactionStore.cs",
+              "RelativeToolTip": "backend\\FinancialMonitor.Api\\Storag\\ITransactionStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T00:01:02.656Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
